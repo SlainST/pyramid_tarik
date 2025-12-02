@@ -1,0 +1,8 @@
+LICENSE
+pyproject.toml
+src/pyramd_code_project.egg-info/PKG-INFO
+src/pyramd_code_project.egg-info/SOURCES.txt
+src/pyramd_code_project.egg-info/dependency_links.txt
+src/pyramd_code_project.egg-info/top_level.txt
+src/pyramitCode/__init__.py
+src/pyramitCode/pyramitCode.py
